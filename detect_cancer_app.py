@@ -7,6 +7,9 @@
 # ── INSTALL FIRST IN TERMINAL ────────────────────────────────
 # pip install gradio ultralytics opencv-python pillow
 
+import utils.http_session
+import utils.transport
+import utils.session
 import gradio as gr
 import cv2
 import numpy as np

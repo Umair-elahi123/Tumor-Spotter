@@ -63,7 +63,6 @@ MANIFEST
 *.ipynb
 
 # ── IDE / Editor ─────────────────────────────────────────────
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -77,8 +76,6 @@ Desktop.ini
 $RECYCLE.BIN/
 
 # ── Environment Variables ────────────────────────────────────
-.env
-.env.local
 .env.*.local
 *.env
 
@@ -126,3 +123,5 @@ docs/_build/
 # ── Keep These Files ─────────────────────────────────────────
 # !.gitkeep files in empty directories
 !**/.gitkeep
+config.bat
+node_modules
